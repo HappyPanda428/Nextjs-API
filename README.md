@@ -4,10 +4,6 @@
   <p><strong>⚡ A high-performance REST API for scraping anime data from anikoto.net — built with Next.js 16 ⚡</strong></p>
 
   <p>
-    <a href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FTeramoto669%2Fanikoto-scrap-api"><img src="https://vercel.com/button" alt="Deploy with Vercel"></a>
-  </p>
-
-  <p>
     <img src="https://img.shields.io/badge/Next.js-16-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js 16">
     <img src="https://img.shields.io/badge/React-19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React 19">
     <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript 5">
@@ -22,17 +18,6 @@
     <img src="https://img.shields.io/badge/scraping-Cheerio-e8742a?style=flat-square&logo=cheerio&logoColor=white" alt="Cheerio">
     <img src="https://img.shields.io/badge/Cloudflare-Worker%20proxy-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Worker proxy">
   </p>
-
-  <p>
-    <a href="https://github.com/Teramoto669/anikoto-scrap-api/stargazers"><img src="https://img.shields.io/github/stars/Teramoto669/anikoto-scrap-api?style=flat-square&logo=github&color=facc15" alt="GitHub stars"></a>
-    <a href="https://github.com/Teramoto669/anikoto-scrap-api/network/members"><img src="https://img.shields.io/github/forks/Teramoto669/anikoto-scrap-api?style=flat-square&logo=github" alt="GitHub forks"></a>
-    <a href="https://github.com/Teramoto669/anikoto-scrap-api/issues"><img src="https://img.shields.io/github/issues/Teramoto669/anikoto-scrap-api?style=flat-square&logo=github" alt="GitHub issues"></a>
-    <a href="https://github.com/Teramoto669/anikoto-scrap-api/commits"><img src="https://img.shields.io/github/last-commit/Teramoto669/anikoto-scrap-api?style=flat-square&logo=git&logoColor=white" alt="Last commit"></a>
-    <img src="https://img.shields.io/badge/License-MIT-22c55e?style=flat-square" alt="License MIT">
-    <img src="https://img.shields.io/badge/PRs-welcome-ff69b4?style=flat-square" alt="PRs welcome">
-  </p>
-
-  <p>👤 Author: <strong>Teramoto</strong></p>
 
   <p>
     <a href="#-features">✨ Features</a> •
@@ -340,15 +325,3 @@ public/
 - [Node-Cache](https://www.npmjs.com/package/node-cache) — in-memory caching
 - [OpenAPI 3.0](https://spec.openapis.org/oas/v3.0.3) — machine-readable spec behind the interactive docs page
 - [Brotli / gzip](https://nodejs.org/api/zlib.html) — optional response compression (Node `zlib`)
-
----
-
-## 👤 Author
-
-<div align="center">
-
-**Made by Teramoto** · [github.com/Teramoto669](https://github.com/Teramoto669)
-
-⭐ If this project helps you, consider giving it a star!
-
-</div>
